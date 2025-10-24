@@ -1,0 +1,215 @@
+.container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 80px;
+}
+
+.main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section {
+  margin-bottom: 32px;
+}
+
+.sectionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: #333;
+  margin-bottom: 16px;
+}
+
+.viewAllButton {
+  background: transparent;
+  color: #667eea;
+  font-size: 14px;
+  font-weight: 600;
+  padding: 8px 16px;
+  border-radius: 6px;
+  transition: background-color 0.3s ease;
+}
+
+.viewAllButton:hover {
+  background-color: #f0f0f0;
+}
+
+/* Maintenance List Styles */
+.maintenanceList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.maintenanceCard {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.maintenanceCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+}
+
+.maintenanceCard.completed {
+  background-color: #f1f8f4;
+  border: 2px solid #4caf50;
+}
+
+.maintenanceHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 16px;
+}
+
+.maintenanceInfo {
+  flex: 1;
+}
+
+.maintenanceName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0 0 8px 0;
+}
+
+.maintenanceFrequency {
+  font-size: 14px;
+  color: #666;
+  margin: 0 0 8px 0;
+}
+
+.maintenanceCategory {
+  display: inline-block;
+  background-color: #e3e8ff;
+  color: #667eea;
+  padding: 4px 12px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.completedBadge {
+  background-color: #4caf50;
+  color: white;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.maintenanceActions {
+  display: flex;
+  gap: 12px;
+}
+
+.instructionsButton,
+.completeButton {
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+.instructionsButton {
+  background-color: #f5f5f5;
+  color: #333;
+}
+
+.instructionsButton:hover {
+  background-color: #e0e0e0;
+}
+
+.completeButton {
+  background-color: #4caf50;
+  color: white;
+}
+
+.completeButton:hover {
+  background-color: #45a049;
+}
+
+/* Service History Styles */
+.historyPreview {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.historyText {
+  color: #666;
+  margin: 0;
+  font-size: 15px;
+}
+
+/* DIY Guides Styles */
+.systemsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 16px;
+}
+
+.systemCard {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.systemCard:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.systemIcon {
+  font-size: 40px;
+}
+
+.systemName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 16px;
+  }
+  
+  .sectionHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+  }
+  
+  .maintenanceActions {
+    flex-direction: column;
+  }
+  
+  .systemsGrid {
+    grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  }
+}

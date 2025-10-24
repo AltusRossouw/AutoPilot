@@ -1,0 +1,89 @@
+.container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  padding: 20px;
+}
+
+.content {
+  background: white;
+  border-radius: 20px;
+  padding: 40px;
+  max-width: 500px;
+  width: 100%;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.header {
+  margin-bottom: 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 700;
+  color: #667eea;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 24px;
+  color: #333;
+  margin: 0;
+}
+
+.vehicleCard {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 16px;
+  padding: 40px;
+  margin-bottom: 40px;
+}
+
+.vehicleImage {
+  font-size: 80px;
+  margin-bottom: 20px;
+}
+
+.vehicleName {
+  font-size: 22px;
+  color: white;
+  margin: 0;
+  font-weight: 600;
+}
+
+.buttonGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.confirmButton {
+  background-color: #4caf50;
+  color: white;
+  font-size: 18px;
+  font-weight: 600;
+  padding: 16px;
+  border-radius: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.confirmButton:hover {
+  background-color: #45a049;
+}
+
+.backButton {
+  background: transparent;
+  color: #667eea;
+  font-size: 16px;
+  padding: 12px;
+  border: 2px solid #667eea;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+}
+
+.backButton:hover {
+  background-color: #667eea;
+  color: white;
+}

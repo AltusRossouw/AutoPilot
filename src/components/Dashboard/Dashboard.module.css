@@ -1,0 +1,230 @@
+.container {
+  min-height: 100vh;
+  background-color: #f5f5f5;
+  padding-bottom: 80px;
+}
+
+.main {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.cardIcon {
+  font-size: 28px;
+}
+
+.cardTitle {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  margin: 0;
+}
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.cardDescription {
+  color: #666;
+  font-size: 14px;
+  margin: 0;
+}
+
+.cardButton {
+  background-color: #667eea;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.cardButton:hover {
+  background-color: #5568d3;
+}
+
+/* Maintenance Card Styles */
+.maintenanceItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+}
+
+.maintenanceInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.maintenanceLabel {
+  font-weight: 600;
+  color: #333;
+}
+
+.maintenanceDue {
+  font-size: 14px;
+  color: #666;
+}
+
+.statusIndicator {
+  font-size: 20px;
+}
+
+/* Common Problems Card Styles */
+.problemsList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.problemItem {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  text-align: left;
+  font-size: 15px;
+  color: #333;
+  transition: background-color 0.3s ease;
+}
+
+.problemItem:hover {
+  background-color: #ececec;
+}
+
+.problemItem span:first-child {
+  font-size: 20px;
+}
+
+/* AI Form Styles */
+.aiForm {
+  display: flex;
+  gap: 12px;
+}
+
+.aiInput {
+  flex: 1;
+  padding: 12px 16px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.aiInput:focus {
+  border-color: #667eea;
+}
+
+.aiButton {
+  background-color: #667eea;
+  color: white;
+  padding: 12px 24px;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.aiButton:hover {
+  background-color: #5568d3;
+}
+
+/* Health Score Styles */
+.healthScore {
+  display: flex;
+  gap: 24px;
+  align-items: center;
+}
+
+.scoreCircle {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 16px;
+}
+
+.scoreCircle[data-status="good"] {
+  background-color: #e8f5e9;
+  color: #4caf50;
+}
+
+.scoreCircle[data-status="warning"] {
+  background-color: #fff3e0;
+  color: #ff9800;
+}
+
+.scoreCircle[data-status="critical"] {
+  background-color: #ffebee;
+  color: #f44336;
+}
+
+.healthDetails {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.healthItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  color: #666;
+}
+
+.healthStatus {
+  font-size: 18px;
+}
+
+.lastScanned {
+  font-size: 12px;
+  color: #999;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .main {
+    padding: 16px;
+  }
+  
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
